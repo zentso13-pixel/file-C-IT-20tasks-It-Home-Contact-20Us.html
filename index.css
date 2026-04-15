@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body{
+    background: linear-gradient(to right, #0f172a, #111827);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header{
+    background-color: #0b1220;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    border-bottom: 1px solid #1f2937;
+}
+
+.logo{
+    width: 65px;
+}
+
+.header-links a{
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-left: 15px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.header-links a:hover{
+    background-color: #1f2937;
+    color: #14b8a6;
+}
+
+main{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.card-page{
+    width: 420px;
+    border-radius: 18px;
+    padding: 4px;
+    background: linear-gradient(135deg,#14b8a6,#6366f1);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+.card__content{
+    background: #0b1220;
+    border-radius: 15px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+label{
+    color: #e2e8f0;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+input,
+textarea{
+    background: #111827;
+    border: 1px solid #334155;
+    padding: 10px;
+    border-radius: 10px;
+    color: #e5e7eb;
+    outline: none;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+input:focus,
+textarea:focus{
+    border-color: #14b8a6;
+    box-shadow: 0 0 0 2px rgba(20,184,166,0.2);
+}
+
+textarea{
+    resize: none;
+    height: 90px;
+}
+
+.send{
+    margin-top: 10px;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(to right, #14b8a6, #6366f1);
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.send:hover{
+    opacity: 0.85;
+}
+
+.footer{
+    text-align: center;
+    padding: 10px;
+    background: #0b1220;
+    color: #94a3b8;
+    font-size: 14px;
+}
